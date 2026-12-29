@@ -1,0 +1,4 @@
+-r requirements.txt
+gurobipy==10.0.1
+ortools==9.15.6755
+psutil

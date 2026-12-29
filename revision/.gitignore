@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.log
+bold2021_author_source/
+runs/
+pairs/
+*.sol
+figures/
+*.lp
+*.mps
+endpoint_audit.csv
